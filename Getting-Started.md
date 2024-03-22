@@ -40,7 +40,7 @@ Success! Check out the SCOS Sensor browsable API at `localhost`!
 
 ## License
 
-See [LICENSE](LICENSE.md)
+See the SCOS Sensor license: [LICENSE.md](https://github.com/NTIA/scos-sensor/blob/master/LICENSE.md)
 
 TEKTRONIX and TEK are registered trademarks of Tektronix, Inc.
 
