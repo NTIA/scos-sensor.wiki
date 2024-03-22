@@ -25,7 +25,7 @@ python3 -m pip install --upgrade pip # upgrade to pip>=18.1
 python3 -m pip install -r src/requirements-dev.txt
 ```
 
-## Using pip-tools
+## Using `pip-tools`
 
 Direct dependencies of SCOS Sensor are declared in `src/requirements.in` and `src/requirements-dev.in`. From these files, [`pip-tools`](https://github.com/jazzband/pip-tools) can be used to 
 compile files (`src/requirements.txt` and `src/requirements-dev.txt`) with all the dependencies and transitive dependencies
@@ -54,28 +54,27 @@ Use `pip-sync` to match your virtual environment to `requirements-dev.txt`:
 pip-sync requirements.txt requirements-dev.txt
 ```
 
-### Running Tests
+## Running Tests
 
-Ideally, you should add a test that covers any new feature that you add.
+Ideally, you should add a unit test that covers any new feature that you add.
 If you've done that, then running the included test suite is the easiest
 way to check that everything is working. In any case, all tests should be
 run after making any local modifications to ensure that you haven't
 caused a regression.
 
-`scos-sensor` uses [pytest](https://docs.pytest.org/en/latest/)
+SCOS Sensor uses [pytest](https://docs.pytest.org/en/latest/)
 and [pytest-django](
-<https://pytest-django.readthedocs.io/en/latest/>) for testing.
+https://pytest-django.readthedocs.io/en/latest/) for testing.
 Tests are organized by
 [application](
-<https://docs.djangoproject.com/en/dev/ref/applications/#projects-and-applications>)
-, so tests related to the scheduler are in `./src/scheduler/tests`. [tox](
+https://docs.djangoproject.com/en/dev/ref/applications/#projects-and-applications), so tests related to the scheduler are in `src/scheduler/tests`. [tox](
 <https://tox.readthedocs.io/en/latest/>) is a tool that can run all available
 tests in a virtual environment against all supported versions of Python.
 Running `pytest` directly is faster, but running `tox` is a more thorough
 test.
 
 The following commands install the sensor's development requirements. We highly
-recommend you initialize a virtual development environment using a tool such a `conda`
+recommend you initialize a virtual development environment using a tool such as conda
 or `venv` first.
 
 ```bash
@@ -86,9 +85,11 @@ tox --recreate  # if you change `requirements.txt`
 tox -e coverage # check where test coverage lacks
 ```
 
-### Running Docker with Local Changes
+The full tox test suite is run using GitHub Actions when pull requests are made. It is recommended to run tests yourself before opening a pull request to help identify and resolve errors as early as possible.
 
-The docker-compose file and application code look for information
+## Running Docker with Local Changes
+
+The Compose file and application code look for information
 from the environment when run, so it's necessary to source the
 following file in each shell that you intend
 to launch the sensor from.
@@ -101,7 +102,7 @@ source ./env
 ```
 
 Then, build the API docker image locally, which will satisfy the `smsntia/scos-sensor`
-and `smsntia/autoheal` images in the Docker compose file and bring up the sensor.
+and `smsntia/autoheal` images in the Compose file and bring up the sensor.
 
 ```bash
 docker-compose down
@@ -110,14 +111,13 @@ docker-compose up -d
 docker-compose logs --follow api
 ```
 
-### Running Development Server (Not Recommended)
+## Running Development Server (Not Recommended)
 
-Running the sensor API outside of Docker is possible but not recommended, since Django
+Running the SCOS Sensor API outside of Docker is possible but not recommended, since Django
 is being asked to run without several security features it expects. See
 [Common Issues](#common-issues) for some hints when running the sensor in this way. The
 following steps assume you've already set up some kind of virtual environment and
-installed python dev requirements from [Requirements and Configuration](
-    #requirements-and-configuration).
+installed development requirements from [Requirements and Setup](#requirements-and-setup).
 
 ```bash
 docker-compose up -d db
@@ -129,7 +129,7 @@ export MOCK_SIGAN=1 MOCK_SIGAN_RANDOM=1 # if running without signal analyzer att
 ./manage.py runserver
 ```
 
-#### Common Issues
+## Common Issues
 
 - The development server serves on localhost:8000, not :80
 - If you get a Forbidden (403) error, close any tabs and clear any cache and cookies
@@ -149,7 +149,7 @@ all Python code that's checked in to have been run through an auto-formatter.
 
 This project uses a Python auto-formatter called Black. You probably won't like every
 decision it makes, but our continuous integration test-runner will reject your commit
-if it's not properly formatted.
+if it's not properly formatted. *TODO: this currently isn't true, but should be!*
 
 Additionally, import statement sorting is handled by isort.
 
