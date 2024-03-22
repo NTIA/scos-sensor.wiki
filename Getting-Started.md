@@ -16,7 +16,7 @@ This page describes how to spin up a production-grade SCOS sensor using a Tektro
     git clone https://github.com/NTIA/scos-sensor.git
     cd scos-sensor
     ```
-3. Copy the environment template file, `env.template`, and modify it if needed. The default settings in this file are configured to run a development environment on your local system. See [Configuring SCOS Sensor](#configuring-scos-sensor) for details about each of these options.
+3. Copy the environment template file, `env.template`, and modify it if needed. The default settings in this file are configured to run a development environment on your local system. See [Configuring SCOS Sensor](../Configuring-SCOS-Sensor) for details about each of these options.
 
     ```bash
     cp env.template env
