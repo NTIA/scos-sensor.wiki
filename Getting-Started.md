@@ -11,21 +11,25 @@ This page describes how to spin up a production-grade SCOS sensor using a Tektro
 
 1. Install [Git](https://git-scm.com/), [Docker](https://www.docker.com/), and [Docker Compose](https://docs.docker.com/compose/)
 2. Clone the `NTIA/scos-sensor` GitHub repository:
+
     ```bash
     git clone https://github.com/NTIA/scos-sensor.git
     cd scos-sensor
     ```
 3. Copy the environment template file, `env.template`, and modify it if needed. The default settings in this file are configured to run a development environment on your local system. See [Configuring SCOS Sensor](#configuring-scos-sensor) for details about each of these options.
+
     ```bash
     cp env.template env
     # Before running the next command, modify the env file as-needed
     source ./env
     ```
 4. Create the sensor certificate. A script is provided to generate a certificate authority (CA) and localhost SSL certificate for the sensor. The CA and sensor certificate will have dummy values for the subject and password, and should **only** be used for testing purposes. This testing setup will allow you to connect to the SCOS Sensor web API from the same computer where it is hosted. To create a certificate specific to your host and organization, see the [Security](#security) page.
+
     ```bash
     bash ./scripts/create_localhost_cert.sh
     ```
 5. Run the Dockerized stack.
+
     ```bash
     docker compose up -d --build
     docker compose logs --follow api
