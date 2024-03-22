@@ -8,17 +8,15 @@ Please refer to the [README](https://github.com/NTIA/scos-sensor/blob/master/REA
 
 This page contains helpful information for developers wishing to contribute to SCOS Sensor.
 
-## Running the Sensor in Development
+The following techniques can be used to make and test local modifications to SCOS Sensor. Sections are in
+order, so [Running Tests](#running-tests) assumes you've done the setup steps in [Requirements and
+Setup](#requirements-and-setup).
 
-The following techniques can be used to make local modifications. Sections are in
-order, so "Running Tests" assumes you've done the setup steps in “Requirements and
-Configuration”.
-
-### Requirements and Configuration
+## Requirements and Setup
 
 It is highly recommended that you first initialize a virtual development environment
-using a tool such a conda or venv. The following commands create a virtual environment
-using venv and install the required dependencies for development and testing.
+using a tool such a [conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) or [`venv`](https://docs.python.org/3/library/venv.html). The following commands create a virtual environment
+using `venv` and install the required dependencies for development and testing.
 
 ```bash
 python3 -m venv ./venv
@@ -27,38 +25,34 @@ python3 -m pip install --upgrade pip # upgrade to pip>=18.1
 python3 -m pip install -r src/requirements-dev.txt
 ```
 
-### Using pip-tools
+## Using pip-tools
 
-It is recommended to keep direct dependencies in a separate file. The direct
-dependencies are in the requirements.in and requirements-dev.in files. Then pip-tools
-can be used to generate files with all the dependencies and transitive dependencies
-(sub-dependencies). The files containing all the dependencies are in requirements.txt
-and requirements-dev.txt. Run the following in the virtual environment to install
-pip-tools.
+Direct dependencies of SCOS Sensor are declared in `src/requirements.in` and `src/requirements-dev.in`. From these files, [`pip-tools`](https://github.com/jazzband/pip-tools) can be used to 
+compile files (`src/requirements.txt` and `src/requirements-dev.txt`) with all the dependencies and transitive dependencies
+(sub-dependencies) pinned to specific versions. Run the following in the virtual environment to install
+`pip-tools`:
 
 ```bash
 python -m pip install pip-tools
 ```
 
-To update requirements.txt after modifying requirements.in:
+To update `requirements.txt` after modifying `requirements.in`:
 
 ```bash
 pip-compile requirements.in
 ```
 
-To update requirements-dev.txt after modifying requirements.in or requirements-dev.in:
+To update `requirements-dev.txt` after modifying either `requirements.in` or `requirements-dev.in`:
 
 ```bash
 pip-compile requirements-dev.in
 ```
 
-Use pip-sync to match virtual environment to requirements-dev.txt:
+Use `pip-sync` to match your virtual environment to `requirements-dev.txt`:
 
 ```bash
 pip-sync requirements.txt requirements-dev.txt
 ```
-
-For more information about pip-tools, see <https://pip-tools.readthedocs.io/en/latest/#>
 
 ### Running Tests
 
