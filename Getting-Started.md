@@ -4,7 +4,8 @@ This Wiki is currently being developed.
 
 Please refer to the [README](https://github.com/NTIA/scos-sensor/blob/master/README.md) for information about SCOS Sensor in the meantime.
 
-# Getting Started
+***
+
 
 This page describes how to spin up a production-grade SCOS sensor using a Tektronix® RSA 306B signal analyzer. Running SCOS Sensor requires an Intel-based host computer running Linux.
 
