@@ -8,13 +8,13 @@ Please refer to the [README](https://github.com/NTIA/scos-sensor/blob/master/REA
 
 This page contains helpful information for developers wishing to contribute to SCOS Sensor.
 
-### Running the Sensor in Development
+## Running the Sensor in Development
 
 The following techniques can be used to make local modifications. Sections are in
 order, so "Running Tests" assumes you've done the setup steps in “Requirements and
 Configuration”.
 
-#### Requirements and Configuration
+### Requirements and Configuration
 
 It is highly recommended that you first initialize a virtual development environment
 using a tool such a conda or venv. The following commands create a virtual environment
@@ -27,7 +27,7 @@ python3 -m pip install --upgrade pip # upgrade to pip>=18.1
 python3 -m pip install -r src/requirements-dev.txt
 ```
 
-#### Using pip-tools
+### Using pip-tools
 
 It is recommended to keep direct dependencies in a separate file. The direct
 dependencies are in the requirements.in and requirements-dev.in files. Then pip-tools
@@ -60,7 +60,7 @@ pip-sync requirements.txt requirements-dev.txt
 
 For more information about pip-tools, see <https://pip-tools.readthedocs.io/en/latest/#>
 
-#### Running Tests
+### Running Tests
 
 Ideally, you should add a test that covers any new feature that you add.
 If you've done that, then running the included test suite is the easiest
@@ -92,7 +92,7 @@ tox --recreate  # if you change `requirements.txt`
 tox -e coverage # check where test coverage lacks
 ```
 
-#### Running Docker with Local Changes
+### Running Docker with Local Changes
 
 The docker-compose file and application code look for information
 from the environment when run, so it's necessary to source the
@@ -116,7 +116,7 @@ docker-compose up -d
 docker-compose logs --follow api
 ```
 
-#### Running Development Server (Not Recommended)
+### Running Development Server (Not Recommended)
 
 Running the sensor API outside of Docker is possible but not recommended, since Django
 is being asked to run without several security features it expects. See
@@ -135,7 +135,7 @@ export MOCK_SIGAN=1 MOCK_SIGAN_RANDOM=1 # if running without signal analyzer att
 ./manage.py runserver
 ```
 
-##### Common Issues
+#### Common Issues
 
 - The development server serves on localhost:8000, not :80
 - If you get a Forbidden (403) error, close any tabs and clear any cache and cookies
@@ -148,7 +148,7 @@ export MOCK_SIGAN=1 MOCK_SIGAN_RANDOM=1 # if running without signal analyzer att
   requirements.txt.` This should let the devserver fall back to system sitepackages for
   the signal analyzer driver only.
 
-### Committing
+## Committing
 
 Besides running the test suite and ensuring that all tests are passed, we also expect
 all Python code that's checked in to have been run through an auto-formatter.
