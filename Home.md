@@ -29,10 +29,10 @@ SCOS Sensor was designed by NTIA/ITS with the following goals in mind:
 
 **TODO: update/add to this**
 
-[SCOS Control Plane API Reference](https://ntia.github.io/scos-sensor/)
-[SCOS Data Transfer Specification](https://github.com/NTIA/sigmf-ns-ntia)
-[SCOS Actions](https://github.com/NTIA/scos-actions)
-[SCOS USRP](https://github.com/NTIA/scos-usrp)
+- [SCOS Control Plane API Reference](https://ntia.github.io/scos-sensor/)
+- [SCOS Data Transfer Specification](https://github.com/NTIA/sigmf-ns-ntia)
+- [SCOS Actions](https://github.com/NTIA/scos-actions)
+- [SCOS USRP](https://github.com/NTIA/scos-usrp)
 
 ## License
 
@@ -40,5 +40,5 @@ View the SCOS Sensor license: [`LICENSE.md`](https://github.com/NTIA/scos-sensor
 
 ## Contact
 
-For technical questions about scos-sensor, contact Justin Haze, [jhaze@ntia.gov](mailto:jhaze@ntia.gov)
+For technical questions about SCOS Sensor, contact Justin Haze, [jhaze@ntia.gov](mailto:jhaze@ntia.gov)
 
