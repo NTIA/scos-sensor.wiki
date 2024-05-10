@@ -1,11 +1,3 @@
-# 🚧 Under Construction 🚧
-
-This Wiki is currently being developed.
-
-Please refer to the [README](https://github.com/NTIA/scos-sensor/blob/master/README.md) for information about SCOS Sensor in the meantime.
-
-***
-
 Support for heterogeneous sensor hardware is a central design component of SCOS Sensor. Different signal analyzers and networked sensor components interface with SCOS Sensor through SCOS plugins. This page catalogs the current stock of plugins and the hardware for which they provide SCOS compatibility.
 
 ## Signal Analyzers
