@@ -29,7 +29,7 @@ Normal usage of SCOS Sensor requires a signal analyzer, such as a spectrum analy
     ```
 
 3. Enable the mock signal analyzer
-    Open up the new file `env` with a text editor of your choosing, and modify or add the following:
+    Open up the new file `env` with a text editor of your choosing, and add the following:
     ```
     MOCK_SIGAN=1         # Enables mock signal analyzer
     MOCK_SIGAN_RANDOM=1  # Enables randomization of data produced by the mock signal analyzer
