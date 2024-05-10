@@ -1,6 +1,12 @@
-## Preselector Definition File
+SCOS Sensor can be configured to support preselectors. This page provides details about preselector support and an example configuration of using a `WebRelayPreselector`from the [NTIA/ITS Preselector API](https://github.com/NTIA/Preselector).
 
-To use a preselector with the [NTIA/ITS Preselector API](https://github.com/NTIA/Preselector), you must create and populate a JSON preselector definition file. This file defines the various states, sensors, inputs, and control URLs for a given preselector. By default, SCOS Sensor looks in the `configs` directory for the file `preselector_config.json`. However, the location of this file is configurable using the `PRESELECTOR_CONFIG` environment variable. An example is provided below for a `WebRelayPreselector`.
+## Preselector Module and Class
+
+SCOS Sensor's preselector handling is determined by the values of the environment variables `PRESELECTOR_MODULE` and `PRESELECTOR_CLASS`. At present, the only supported preselector module is the default, the [NTIA/ITS Preselector API](https://github.com/NTIA/Preselector). The default preselector class is the `WebRelayPreselector`, defined in that module. If you wish to replace this with another module, modify the environment variables such that `PRESELECTOR_MODULE` is the name of a Python module which implements the preselector as a class with the name defined by `PRESELECTOR_CLASS`.
+
+## Preselector Configuration File
+
+To use a preselector with the [NTIA/ITS Preselector API](https://github.com/NTIA/Preselector), you must create and populate a JSON preselector configuration file. This file defines the various states, sensors, inputs, and control URLs for a given preselector. By default, SCOS Sensor looks in the `configs` directory for the file `preselector_config.json`. However, the location of this file is configurable using the `PRESELECTOR_CONFIG` environment variable. An example is provided below for a `WebRelayPreselector`.
 
 ### Example `preselector_definition.json`
 
