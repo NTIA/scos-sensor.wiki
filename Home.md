@@ -1,11 +1,3 @@
-# 🚧 Under Construction 🚧
-
-Please refer to the [README](https://github.com/NTIA/scos-sensor/blob/master/README.md) for information about SCOS Sensor in the meantime.
-
-***
-
-# SCOS Sensor
-
 SCOS Sensor is a work-in-progress reference implementation of the [IEEE 802.15.22.3 Spectrum Characterization and Occupancy Sensing](https://standards.ieee.org/standard/802_15_22_3-2020.html) sensor, developed by the [Institute for Telecommunication Sciences](https://its.ntia.gov) (ITS), the research and engineering arm of the [National Telecommunications and Information Administration](https://www.ntia.gov/) (NTIA). SCOS Sensor implements a RESTful API which allows authorized users to discover a sensor's capabilities, schedule actions, and acquire resultant data.
 
 ## Introduction
