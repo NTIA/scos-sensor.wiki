@@ -60,7 +60,7 @@ This page provides an overview and definitions of high-level concepts used by SC
   stored in a local database. The full metadata can be read directly through the
   self-hosted website or retrieved in plain text via a single API call. Our metadata
   and data format is an extension of, and compatible with, the [SigMF](
-  <https://github.com/gnuradio/sigmf>) specification - see [sigmf-ns-ntia](
+  <https://github.com/sigmf/sigmf>) specification - see [sigmf-ns-ntia](
   <https://github.com/NTIA/sigmf-ns-ntia>).
 
 - **Task Result**: A record of the outcome of a task. A result is recorded for each task
