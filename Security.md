@@ -1,11 +1,3 @@
-# 🚧 Under Construction 🚧
-
-This Wiki is currently being developed.
-
-Please refer to the [README](https://github.com/NTIA/scos-sensor/blob/master/README.md) for information about SCOS Sensor in the meantime.
-
-***
-
 This page describes authentication, permissions, and certificates used to access a SCOS sensor, as well as the authentication modes available for callback functionality. Two different types of authentication are available for authenticating against the sensor and for authenticating when using a callback URL.
 
 ### Sensor Authentication And Permissions
