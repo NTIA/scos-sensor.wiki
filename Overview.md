@@ -1,5 +1,18 @@
 ## Introduction
 
+SCOS Sensor was designed by NTIA/ITS with the following goals in mind:
+
+- Easy-to-use sensor control and data retrieval via IP network
+- Low-cost, open-source development resources
+- Design flexibility, to allow developers to evolve sensor technologies and metrics
+- Hardware agnostic
+- Discoverable sensor capabilities
+- Task scheduling, using start/stop times, repeat intervals, and/or task priority
+- Standardized metadata/data format that supports cooperative sensing and open data initiatives
+- Security controls to prevent unauthorized users from accessing sensor functionality
+- Easy-to-deploy with provisioned and configured OS
+- Quality assurance of software via automated testing prior to release
+
 ## Design and Usage
 
 Sensor control is accomplished through a RESTful API. The API is designed to be rich
