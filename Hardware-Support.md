@@ -4,7 +4,7 @@ Instructions for getting started using either Tektronix® or Ettus signal analyz
 
 ## Signal Analyzers
 
-These plugins implement [signal analyzer interfaces](https://github.com/NTIA/scos-actions/blob/master/scos_actions/hardware/sigan_iface.py) which expose the functionality of a given signal analyzer to SCOS Sensor. The repositories containing these plugins may also provide other files, such as Docker base images, which are required to use the supported hardware. Additional drivers may be required which are not contained within these repositories for licensing reasons. The following plugins exist to provide support for signal analyzers:
+These plugins implement [signal analyzer interfaces](https://github.com/NTIA/scos-actions/blob/master/scos_actions/hardware/sigan_iface.py) which expose the functionality of a given signal analyzer to SCOS Sensor. The repositories containing these plugins may also provide other files, such as Docker base images, which are required to use the supported hardware. Additional drivers may be required which are not contained within these repositories for licensing reasons. To configure SCOS Sensor a given signal analyzer, review the instructions in the plugin repository. The following plugins exist to provide support for signal analyzers:
 
 | SCOS Plugin | Supports Devices | Notes |
 |-------------|------------------|-------|
