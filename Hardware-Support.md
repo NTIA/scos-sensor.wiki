@@ -1,4 +1,4 @@
-Support for heterogeneous sensor hardware is a central design component of SCOS Sensor. Different signal analyzers and networked sensor components interface with SCOS Sensor through SCOS plugins. This page catalogs the current stock of plugins and the hardware for which they provide SCOS compatibility.
+Support for heterogeneous sensor hardware is a central design component of SCOS Sensor. Different signal analyzers and networked sensor components interface with SCOS Sensor through SCOS plugins. This page catalogs the current stock of plugins and the hardware for which they provide SCOS compatibility. Instructions for getting started using either Tektronix® or Ettus signal analyzers are provided in [Tutorial 2](https://github.com/NTIA/scos-sensor/wiki/Tutorial-2:-Run-SCOS-Sensor-with-an-Attached-Signal-Analyzer)
 
 ## Signal Analyzers
 
@@ -7,7 +7,7 @@ These plugins implement [signal analyzer interfaces](https://github.com/NTIA/sco
 | SCOS Plugin | Supports Devices | Notes |
 |-------------|------------------|-------|
 | [`scos-keysight`](https://github.com/NTIA/scos-keysight) | Keysight N6841A | Outdated, not currently maintained | 
-| [`scos-tekrsa`](https://github.com/NTIA/scos-tekrsa) | Tektronix® RSA3xx, RSA5xx, and RSA6xx | Requires additional drivers from Tektronix |
+| [`scos-tekrsa`](https://github.com/NTIA/scos-tekrsa) | Tektronix RSA3xx, RSA5xx, and RSA6xx | Requires additional drivers from Tektronix |
 | [`scos-usrp`](https://github.com/NTIA/scos-usrp) | Ettus Research USRP Bus Series (B2xx) | |
 
 ## Preselectors
