@@ -36,20 +36,3 @@ This page describes how to spin up a production-grade SCOS sensor using a Tektro
     ```
 
 Success! Check out the SCOS Sensor browsable API at `localhost`!
-
-
-## License
-
-See the SCOS Sensor license: [LICENSE.md](https://github.com/NTIA/scos-sensor/blob/master/LICENSE.md)
-
-TEKTRONIX and TEK are registered trademarks of Tektronix, Inc.
-
-Docker and the Docker logo are trademarks or registered trademarks of Docker, Inc. in the United States and/or other countries. Docker, Inc. and other parties may also have trademark rights in other terms used herein.
-
-## Disclaimer
-
-Certain commercial equipment, instruments, or materials are identified in this project
-were used for the convenience of the developers. In no case does such identification
-imply recommendation or endorsement by the National Telecommunications and Information
-Administration, nor does it imply that the material or equipment identified is
-necessarily the best available for the purpose.
