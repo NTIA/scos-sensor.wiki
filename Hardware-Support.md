@@ -17,3 +17,8 @@ For more information on writing plugins to support new new hardware, see the [SC
 ## Preselectors
 
 NTIA/ITS has created a general software API to control RF preselectors, regardless of their components and control mechanisms. Read more about the preselector API and the supported components in [the NTIA/Preselector repository](https://github.com/NTIA/Preselector). Additionally, read about setup of preselectors in SCOS Sensor at the [Preselector Support](https://github.com/NTIA/scos-sensor/wiki/Preselector-Support) page.
+
+## Relays
+
+SCOS Sensor can be configured with zero or more [network controlled relays](https://www.controlbyweb.com/webrelay/). Relay support is provided by the [NTIA/ITS Preselector API](http://www.github.com/ntia/Preselector) package. Each relay is configured by its own JSON file in the relay configuration directory, which is `configs/switches` by default. An instance of `ControlByWebWebRelay` will be created for each relay configuration file placed in this directory, and all instances will be added to a `switches` dictionary in `scos-actions.hardware`. In addition, each relay is registered to provide status through
+the SCOS Sensor status endpoint as specified in the relay configuration file (see the [Preselector API documentation](http://www.github.com/ntia/Preselector) for additional details).
