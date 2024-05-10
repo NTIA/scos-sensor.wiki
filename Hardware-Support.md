@@ -1,4 +1,6 @@
-Support for heterogeneous sensor hardware is a central design component of SCOS Sensor. Different signal analyzers and networked sensor components interface with SCOS Sensor through SCOS plugins. This page catalogs the current stock of plugins and the hardware for which they provide SCOS compatibility. Instructions for getting started using either Tektronix® or Ettus signal analyzers are provided in [Tutorial 2](https://github.com/NTIA/scos-sensor/wiki/Tutorial-2:-Run-SCOS-Sensor-with-an-Attached-Signal-Analyzer)
+Support for heterogeneous sensor hardware is a central design component of SCOS Sensor. Different signal analyzers and networked sensor components interface with SCOS Sensor through SCOS plugins. This page catalogs the current stock of plugins and the hardware for which they provide SCOS compatibility.
+
+Instructions for getting started using either Tektronix® or Ettus signal analyzers are provided in [Tutorial 2](https://github.com/NTIA/scos-sensor/wiki/Tutorial-2:-Run-SCOS-Sensor-with-an-Attached-Signal-Analyzer).
 
 ## Signal Analyzers
 
