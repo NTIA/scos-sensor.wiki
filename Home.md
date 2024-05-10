@@ -23,9 +23,11 @@ SCOS Sensor was designed by NTIA/ITS with the following goals in mind:
 - Easy-to-deploy with provisioned and configured OS
 - Quality assurance of software via automated testing prior to release
 
-## References
+## Getting Started
 
-**TODO: update/add to this**
+A recommended starting point is [Tutorial 1](https://github.com/NTIA/scos-sensor/wiki/Tutorial-1), which will guide you through getting SCOS Sensor up and running locally on your computer. This tutorial uses a mock signal analyzer, so no sensor hardware is required. Once you've got up and running, read further on the wiki about [Configuring SCOS Sensor](https://github.com/NTIA/scos-sensor/wiki/Configuring-SCOS-Sensor) and [Hardware Support](https://github.com/NTIA/scos-sensor/wiki/Hardware-Support)
+
+## References
 
 - [SCOS Control Plane API Reference](https://ntia.github.io/scos-sensor/)
 - [SCOS Data Transfer Specification](https://github.com/NTIA/sigmf-ns-ntia)
