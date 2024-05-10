@@ -12,6 +12,8 @@ These plugins implement [signal analyzer interfaces](https://github.com/NTIA/sco
 | [`scos-tekrsa`](https://github.com/NTIA/scos-tekrsa) | Tektronix RSA3xx, RSA5xx, and RSA6xx | Requires additional drivers from Tektronix |
 | [`scos-usrp`](https://github.com/NTIA/scos-usrp) | Ettus Research USRP Bus Series (B2xx) | |
 
+For more information on writing plugins to support new new hardware, see the [SCOS Actions documentation](https://github.com/NTIA/scos-actions/blob/master/README.md#development).
+
 ## Preselectors
 
 NTIA/ITS has created a general software API to control RF preselectors, regardless of their components and control mechanisms. Read more about the preselector API and the supported components in [the NTIA/Preselector repository](https://github.com/NTIA/Preselector).
