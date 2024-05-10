@@ -67,7 +67,7 @@ The following is a table containing the full set of environment variables used b
 | Yes
 
 |`CALLBACK_TIMEOUT`
-|Timeout for posts sent to the callback URL when a scheduled action is completed (*TODO: units?*)
+|Timeout for posts sent to the callback URL when a scheduled action is completed (seconds)
 |
 
 |`DEBUG`
