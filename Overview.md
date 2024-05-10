@@ -45,9 +45,10 @@ sensor owner control over what the sensor can be tasked to do. Read more about a
 ## Repository Structure
 
 - `.github/workflows`: workflow configurations for automated testing with GitHub Actions
-- `configs/`: contains the sensor definition file and, optionally, a preselector definition file and one or more calibration files.
+- `configs/`: contains the sensor definition file and, optionally, a preselector configuration file and one or more calibration files.
   - `configs/actions`: used for sideloading actions. Placing YAML action files in this directory will cause the action to be initialized when SCOS Sensor starts.
   - `configs/certs`: CA, server, and client certificates.
+  - `configs/switches`: configuration files for relays to be loaded by the preselector module
 - `docker/`: Dockerfiles used by SCOS Sensor: one for the API container, one for the autoheal container, and one for the NGINX container.
 - `docs/`: documentation, including the [documentation hosted on GitHub pages](
   <https://ntia.github.io/scos-sensor/>) generated from the OpenAPI specification.
