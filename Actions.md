@@ -4,4 +4,4 @@ Common action classes can be re-used by plugins through the [SCOS Actions plugin
 
 SCOS Sensor uses the following convention to discover actions offered by plugins: if any Python package begins with `scos_`, and contains a dictionary of actions at the Python path `package_name.discover.actions`, these actions will automatically be available for scheduling. Similarly, plugins may offer new action types by including a dictionary of action classes at the Python path `package_name.discover.action_classes`. SCOS Sensor will load all plugin actions and action classes prior to creating actions defined in YAML files in the `configs/actions` directory. In this manner, a plugin may add new action types to SCOS Sensor and those new types may be instantiated/parameterized with YAML config files.
 
-For more information on adding actions and hardware support, refer to the [SCOS Actions repository](https://github.com/ntia/scos-actions).
+For more information on adding actions, refer to the [SCOS Actions documentation](https://github.com/NTIA/scos-actions/blob/master/README.md).
