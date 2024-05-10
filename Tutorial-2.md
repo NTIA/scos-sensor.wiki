@@ -1,6 +1,6 @@
 # Run SCOS Sensor with an Attached Signal Analyzer
 
-This tutorial provides instructions to spin up a production-grade SCOS sensor using a Tektronix® RSA signal analyzer. If you don't have an available signal analyzer, you can try out SCOS Sensor using mocked hardware as shown in [Tutorial 1](#Tutorial-1).
+This tutorial provides instructions to spin up a production-grade SCOS sensor using a Tektronix® RSA signal analyzer. If you don't have an available signal analyzer, you can try out SCOS Sensor using mocked hardware as shown in [Tutorial 1](https://github.com/NTIA/scos-sensor/wiki/Tutorial-1).
 
 ## Requirements
 
@@ -22,14 +22,14 @@ Hardware support for devices including signal analyzers and preselectors is prov
     git clone https://github.com/NTIA/scos-sensor.git
     cd scos-sensor
     ```
-3. Copy the template environment variables file, `env.template`, and modify it if needed. The default settings in this file are configured to run a development environment on your local system. See [Configuring SCOS Sensor](../Configuring-SCOS-Sensor) for details about each of these options.
+3. Copy the template environment variables file, `env.template`, and modify it if needed. The default settings in this file are configured to run a development environment on your local system. See [Configuring SCOS Sensor](https://github.com/NTIA/scos-sensor/wiki/Configuring-SCOS-Sensor) for details about each of these options.
 
     ```bash
     cp env.template env
     # Before running the next command, modify the env file as-needed
     source ./env
     ```
-4. Create the sensor certificate. A script is provided to generate a certificate authority (CA) and localhost SSL certificate for the sensor. The CA and sensor certificate will have dummy values for the subject and password, and should **only** be used for testing purposes. This testing setup will allow you to connect to the SCOS Sensor web API from the same computer where it is hosted. To create a certificate specific to your host and organization, see the [Security](#security) page.
+4. Create the sensor certificate. A script is provided to generate a certificate authority (CA) and localhost SSL certificate for the sensor. The CA and sensor certificate will have dummy values for the subject and password, and should **only** be used for testing purposes. This testing setup will allow you to connect to the SCOS Sensor web API from the same computer where it is hosted. To create a certificate specific to your host and organization, see the [Security](https://github.com/NTIA/scos-sensor/wiki/Security) page.
 
     ```bash
     bash ./scripts/create_localhost_cert.sh
