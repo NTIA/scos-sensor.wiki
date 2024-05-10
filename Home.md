@@ -2,7 +2,11 @@ SCOS Sensor is a work-in-progress reference implementation of the [IEEE 802.15.2
 
 ## Getting Started
 
-A recommended starting point is [Tutorial 1](https://github.com/NTIA/scos-sensor/wiki/Tutorial-1:-Run-SCOS-with-a-Mock-Signal-Analyzer), which will guide you through getting SCOS Sensor up and running locally on your computer. This tutorial uses a mock signal analyzer, so no sensor hardware is required. Once you've got up and running, read further on the wiki about [Configuring SCOS Sensor](https://github.com/NTIA/scos-sensor/wiki/Configuring-SCOS-Sensor) and [Hardware Support](https://github.com/NTIA/scos-sensor/wiki/Hardware-Support). If you're interested in contributing to SCOS Sensor, check out the [Development Guide](https://github.com/NTIA/scos-sensor/wiki/Development) for relevant information.
+A recommended starting point is [Tutorial 1](https://github.com/NTIA/scos-sensor/wiki/Tutorial-1:-Run-SCOS-with-a-Mock-Signal-Analyzer), which will guide you through getting SCOS Sensor up and running locally on your computer. This tutorial uses a mock signal analyzer, so no sensor hardware is required. If instead you'd like to get up and running using an actual signal analyzer, refer to [Tutorial 2](https://github.com/NTIA/scos-sensor/wiki/Tutorial-2:-Run-SCOS-Sensor-with-an-Attached-Signal-Analyzer).
+
+Once you've got up and running, read further on the wiki about [Configuring SCOS Sensor](https://github.com/NTIA/scos-sensor/wiki/Configuring-SCOS-Sensor) and [Hardware Support](https://github.com/NTIA/scos-sensor/wiki/Hardware-Support).
+
+SCOS Sensor is an open source project, and contributions are welcome! If you're interested in contributing to SCOS Sensor, check out the [Development Guide](https://github.com/NTIA/scos-sensor/wiki/Development) for some details of the recommended development workflow, running tests, and more.
 
 ## References
 
