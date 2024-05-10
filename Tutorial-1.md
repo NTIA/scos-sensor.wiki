@@ -1,4 +1,4 @@
-# Tutorial: Run SCOS with a Mock Signal Analyzer
+# Run SCOS with a Mock Signal Analyzer
 
 This tutorial provides instructions for running SCOS Sensor locally, without requiring any additional hardware. This is a great way to get started exploring the functionality of SCOS Sensor.
 
