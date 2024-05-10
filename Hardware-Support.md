@@ -16,4 +16,4 @@ For more information on writing plugins to support new new hardware, see the [SC
 
 ## Preselectors
 
-NTIA/ITS has created a general software API to control RF preselectors, regardless of their components and control mechanisms. Read more about the preselector API and the supported components in [the NTIA/Preselector repository](https://github.com/NTIA/Preselector).
+NTIA/ITS has created a general software API to control RF preselectors, regardless of their components and control mechanisms. Read more about the preselector API and the supported components in [the NTIA/Preselector repository](https://github.com/NTIA/Preselector). Additionally, read about setup of preselectors in SCOS Sensor at the [Preselector Support](https://github.com/NTIA/scos-sensor/wiki/Preselector-Support) page.
