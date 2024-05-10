@@ -1,3 +1,5 @@
+## Introduction
+
 ## Design and Usage
 
 Sensor control is accomplished through a RESTful API. The API is designed to be rich
