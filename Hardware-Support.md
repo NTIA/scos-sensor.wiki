@@ -21,17 +21,3 @@ These plugins implement [signal analyzer interfaces](https://github.com/NTIA/sco
 ## Preselectors
 
 NTIA/ITS has created a general software API to control RF preselectors, regardless of their components and control mechanisms. Read more about the preselector API and the supported components in [the NTIA/Preselector repository](https://github.com/NTIA/Preselector).
-
-## License
-
-See the SCOS Sensor license: [LICENSE.md](https://github.com/NTIA/scos-sensor/blob/master/LICENSE.md)
-
-TEKTRONIX and TEK are registered trademarks of Tektronix, Inc.
-
-## Disclaimer
-
-Certain commercial equipment, instruments, or materials are identified in this project
-were used for the convenience of the developers. In no case does such identification
-imply recommendation or endorsement by the National Telecommunications and Information
-Administration, nor does it imply that the material or equipment identified is
-necessarily the best available for the purpose.
