@@ -19,7 +19,7 @@ Normal usage of SCOS Sensor requires a signal analyzer, such as a spectrum analy
     ```
 
 1. Copy the template environment variables file
-    SCOS Sensor provides a file `env.template` which provides default values for environment variables which configure various aspects of the software. See [Configuring SCOS Sensor](../Configuring-SCOS-Sensor) for details about each of these options. For now, we will make a copy of this file, which we will then modify and use.
+    SCOS Sensor provides a file `env.template` which provides default values for environment variables configured to run SCOS Sensor in a development environment on your local system. See [Configuring SCOS Sensor](../Configuring-SCOS-Sensor) for details about each of these options. For now, we will make a copy of this file, which we will then modify and use.
     ```bash
     cp env.template ./env
     ```
