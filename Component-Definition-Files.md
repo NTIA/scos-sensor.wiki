@@ -126,6 +126,8 @@ To use a preselector with the [NTIA/ITS Preselector API](https://github.com/NTIA
 
 ### Example `preselector_definition.json`
 
+The following example defines a `WebRelayPreselector` with three controllable relay states and a variety of sensors. Specifically, this preselector includes multiple temperature sensors, a humidity sensor, voltage monitors, and a "door-open" sensor. Digital inputs to the preselector web relay also provide status flags for the onboard Uninterruptible Power Supply (UPS).
+
 ```json
 {
   "name": "preselector",
