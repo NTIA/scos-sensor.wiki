@@ -1,4 +1,4 @@
-Identifying sensor metadata is primarily written to the _sensor definition file_, a JSON file which resides in the `configs/` directory. If using a preselector via the [NTIA/ITS Preselector API](https://github.com/NTIA/Preselector), an additional _preselector definition file_ is also required. These files, their formats, and examples of each are provided below.
+Sensor metadata and information is primarily written to the _sensor definition file_, a JSON file which resides in the `configs/` directory. This page describes the sensor definition file and provides a real-world example of one as a reference.
 
 ## Sensor Definition File
 
@@ -117,49 +117,5 @@ Here is a real-world example of a sensor definition file used by a sensor deploy
     "supplemental_information": "https://simplynuc.com/wp-content/uploads/2022/07/Topaz2_TechProdSpec_04.docx.pdf"
   },
   "mobile": false
-}
-```
-
-## Preselector Definition File
-
-To use a preselector with the [NTIA/ITS Preselector API](https://github.com/NTIA/Preselector), you must create and populate a JSON preselector definition file. This file defines the various states, sensors, inputs, and control URLs for a given preselector. An example is provided below for a `WebRelayPreselector`.
-
-### Example `preselector_definition.json`
-
-The following example defines a `WebRelayPreselector` with three controllable relay states and a variety of sensors. Specifically, this preselector includes multiple temperature sensors, a humidity sensor, voltage monitors, and a "door-open" sensor. Digital inputs to the preselector web relay also provide status flags for the onboard Uninterruptible Power Supply (UPS).
-
-```json
-{
-  "name": "preselector",
-  "base_url" : "http://192.168.1.2/state.xml",
-  "control_states": {
-      "noise_diode_on" : "1State=1,2State=1,3State=0,4State=0",
-      "noise_diode_off" : "1State=1,2State=0,3State=0,4State=0",
-      "antenna" : "1State=0,2State=0,3State=0,4State=0"
-  },
-  "status_states": {
-    "noise diode powered" : "relay2=1",
-    "antenna path enabled": "relay1=0",
-    "noise diode path enabled": "relay1=1"
-  },
-  "sensors": {
-    "internal_temp": 1,
-    "internal_humidity": 2,
-    "tec_intake_temp": 3,
-    "tec_exhaust_temp": 4
-  },
-  "digital_inputs": {
-      "ups_power": 1,
-      "ups_battery_level": 2,
-      "ups_trouble": 3,
-      "ups_battery_replace": 4
-  },
-  "analog_inputs": {
-      "door_sensor": 1,
-      "5vdc_monitor": 2,
-      "28vdc_monitor": 3,
-      "15vdc_monitor": 4,
-      "24vdc_monitor": 5
-  }
 }
 ```
