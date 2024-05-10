@@ -1,11 +1,3 @@
-# 🚧 Under Construction 🚧
-
-This Wiki is currently being developed.
-
-Please refer to the [README](https://github.com/NTIA/scos-sensor/blob/master/README.md) for information about SCOS Sensor in the meantime.
-
-***
-
 This page contains helpful information for developers wishing to contribute to SCOS Sensor.
 
 The following techniques can be used to make and test local modifications to SCOS Sensor. Sections are in
