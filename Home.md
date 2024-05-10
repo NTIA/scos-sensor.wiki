@@ -1,7 +1,5 @@
 # 🚧 Under Construction 🚧
 
-This Wiki is currently being developed.
-
 Please refer to the [README](https://github.com/NTIA/scos-sensor/blob/master/README.md) for information about SCOS Sensor in the meantime.
 
 ***
@@ -38,7 +36,14 @@ SCOS Sensor was designed by NTIA/ITS with the following goals in mind:
 
 View the SCOS Sensor license: [`LICENSE.md`](https://github.com/NTIA/scos-sensor/blob/master/LICENSE.md)
 
-## Contact
+TEKTRONIX and TEK are registered trademarks of Tektronix, Inc.
 
-For technical questions about SCOS Sensor, contact Justin Haze, [jhaze@ntia.gov](mailto:jhaze@ntia.gov)
+Docker and the Docker logo are trademarks or registered trademarks of Docker, Inc. in the United States and/or other countries. Docker, Inc. and other parties may also have trademark rights in other terms used herein.
 
+## Disclaimer
+
+Certain commercial equipment, instruments, or materials are identified in this project
+were used for the convenience of the developers. In no case does such identification
+imply recommendation or endorsement by the National Telecommunications and Information
+Administration, nor does it imply that the material or equipment identified is
+necessarily the best available for the purpose.
