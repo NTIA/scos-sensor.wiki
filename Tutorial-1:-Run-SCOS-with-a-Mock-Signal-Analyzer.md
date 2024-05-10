@@ -1,6 +1,4 @@
-# Run SCOS with a Mock Signal Analyzer
-
-This tutorial provides instructions for running SCOS Sensor locally, without requiring any additional hardware. This is a great way to get started exploring the functionality of SCOS Sensor. If you have a signal analyzer available, you can instead follow [Tutorial 2](https://github.com/NTIA/scos-sensor/wiki/Tutorial-2).
+This tutorial provides instructions for running SCOS Sensor locally, without requiring any additional hardware. This is a great way to get started exploring the functionality of SCOS Sensor. If you have a signal analyzer available, you can instead follow [Tutorial 2](https://github.com/NTIA/scos-sensor/wiki/Tutorial-2:-Run-SCOS-Sensor-with-an-Attached-Signal-Analyzer).
 
 ## Requirements
 - Linux computer (ARM devices, such as Raspberry Pi, are not currently supported)
