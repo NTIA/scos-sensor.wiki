@@ -1,4 +1,4 @@
-This tutorial provides instructions to spin up a production-grade SCOS sensor using a Tektronix® RSA signal analyzer. If you don't have an available signal analyzer, you can try out SCOS Sensor using mocked hardware as shown in [Tutorial 1](https://github.com/NTIA/scos-sensor/wiki/Tutorial-1).
+This tutorial provides instructions to spin up a production-grade SCOS sensor using a Tektronix® RSA signal analyzer. If you don't have an available signal analyzer, you can try out SCOS Sensor using mocked hardware as shown in [Tutorial 1](https://github.com/NTIA/scos-sensor/wiki/Tutorial-1:-Run-SCOS-with-a-Mock-Signal-Analyzer).
 
 ## Requirements
 
