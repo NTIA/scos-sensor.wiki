@@ -1,5 +1,3 @@
-## Introduction
-
 SCOS Sensor was designed by NTIA/ITS with the following goals in mind:
 
 - Easy-to-use sensor control and data retrieval via IP network
