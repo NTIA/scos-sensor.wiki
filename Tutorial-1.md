@@ -1,6 +1,6 @@
 # Run SCOS with a Mock Signal Analyzer
 
-This tutorial provides instructions for running SCOS Sensor locally, without requiring any additional hardware. This is a great way to get started exploring the functionality of SCOS Sensor.
+This tutorial provides instructions for running SCOS Sensor locally, without requiring any additional hardware. This is a great way to get started exploring the functionality of SCOS Sensor. If you have a signal analyzer available, you can instead follow [Tutorial 2](https://github.com/NTIA/scos-sensor/wiki/Tutorial-2).
 
 ## Requirements
 - Linux computer (ARM devices, such as Raspberry Pi, are not currently supported)
@@ -39,7 +39,7 @@ Normal usage of SCOS Sensor requires a signal analyzer, such as a spectrum analy
     source ./env
     ```
 
-1. Create the sensor certificate. A script is provided to generate a certificate authority (CA) and localhost SSL certificate for the sensor. The CA and sensor certificate will have dummy values for the subject and password, and should **only** be used for testing purposes. This testing setup will allow you to connect to the SCOS Sensor web API from the same computer where it is hosted. To create a certificate specific to your host and organization, see the [Security](#security) page.
+1. Create the sensor certificate. A script is provided to generate a certificate authority (CA) and localhost SSL certificate for the sensor. The CA and sensor certificate will have dummy values for the subject and password, and should **only** be used for testing purposes. This testing setup will allow you to connect to the SCOS Sensor web API from the same computer where it is hosted. To create a certificate specific to your host and organization, see the [Security](https://github.com/NTIA/scos-sensor/wiki/Security) page.
 
     ```bash
     bash ./scripts/create_localhost_cert.sh
