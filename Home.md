@@ -8,12 +8,13 @@ Once you've got up and running, read further on the wiki about [Configuring SCOS
 
 SCOS Sensor is an open source project, and contributions are welcome! If you're interested in contributing to SCOS Sensor, check out the [Development Guide](https://github.com/NTIA/scos-sensor/wiki/Development) for some details of the recommended development workflow, running tests, and more.
 
-## References
+## See Also
 
-- [SCOS Control Plane API Reference](https://ntia.github.io/scos-sensor/)
+- [SCOS Sensor API Reference](https://ntia.github.io/scos-sensor/)
 - [SCOS Data Transfer Specification](https://github.com/NTIA/sigmf-ns-ntia)
 - [SCOS Actions](https://github.com/NTIA/scos-actions)
-- [SCOS USRP](https://github.com/NTIA/scos-usrp)
+- [scos-usrp](https://github.com/NTIA/scos-usrp): Plugin to integrate various Ettus signal analyzers
+- [scos-tekrsa](https://github.com/NTIA/scos-tekrsa): Plugin to integrate various Tektronix spectrum analyzers
 
 ## License
 
