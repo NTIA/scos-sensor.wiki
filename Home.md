@@ -27,3 +27,8 @@ Docker and the Docker logo are trademarks or registered trademarks of Docker, In
 ## Disclaimer
 
 Certain commercial equipment, instruments, or materials identified in this project were used for the convenience of the developers. In no case does such identification imply recommendation or endorsement by the National Telecommunications and Information Administration, nor does it imply that the material or equipment identified is necessarily the best available for the purpose.
+
+## Contact
+
+For technical questions about SCOS Sensor, contact the
+[ITS Spectrum Monitoring Team](mailto:spectrummonitoring@ntia.gov).
