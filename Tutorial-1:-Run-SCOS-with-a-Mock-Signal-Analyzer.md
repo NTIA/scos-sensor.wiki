@@ -2,7 +2,7 @@ This tutorial provides instructions for running SCOS Sensor locally, without req
 
 ## Requirements
 - Linux computer (ARM devices, such as Raspberry Pi, are not currently supported)
-- Python 3.8 or newer
+- Python 3.9 or newer
 - Docker and Docker Compose 
 - Git
 
@@ -12,7 +12,7 @@ Normal usage of SCOS Sensor requires a signal analyzer, such as a spectrum analy
 
 ## Tutorial 
 
-1. Install [Git](https://git-scm.com/), [Docker](https://www.docker.com/), and [Docker Compose](https://docs.docker.com/compose/). Additionally, install Python 3.8 or newer. You may wish to use a virtual environment 
+1. Install [Git](https://git-scm.com/), [Docker](https://www.docker.com/), and [Docker Compose](https://docs.docker.com/compose/). Additionally, install Python (support versions shown above). You may wish to use a virtual environment 
 1. Download SCOS Sensor by cloning the GitHub repository:
     ```bash
     git clone https://github.com/NTIA/scos-sensor.git
