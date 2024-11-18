@@ -5,7 +5,7 @@ This tutorial provides instructions to spin up a production-grade SCOS sensor us
 - Linux computer (ARM devices, such as Raspberry Pi, are not currently supported)
 - Tektronix RSA 3xx, 5xx, or 6xx USB spectrum analyzer, **OR**
 - Ettus USRP B2xx software-defined radio
-- Python 3.8 or newer
+- Python 3.9 or newer
 - Docker and Docker Compose
 
 ## Background: Hardware Support
