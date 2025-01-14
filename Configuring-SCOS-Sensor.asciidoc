@@ -1,4 +1,4 @@
-Configuration of SCOS Sensor is carried out via environment variables. This page contains information about the provided defaults, how they are intended to be used, and a table containing all available settings. Additional configuration is done by populating component definition files; see the [Component Definition Files](https://github.com/NTIA/scos-sensor/wiki/Component-Definition-Files) page for more information.
+Configuration of SCOS Sensor is carried out via environment variables. This page contains information about the provided defaults, how they are intended to be used, and a table containing all available settings. Additional configuration is done by populating component definition files; see the https://github.com/NTIA/scos-sensor/wiki/Component-Definition-Files[Component Definition Files] page for more information.
 
 ## The Provided `env.template` File
 
