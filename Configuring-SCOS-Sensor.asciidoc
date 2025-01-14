@@ -1,5 +1,3 @@
-*Note: this page is written with the assumption that https://github.com/NTIA/scos-sensor/issues/279[this issue] has been resolved.*
-
 Configuration of SCOS Sensor is carried out via environment variables. This page contains information about the provided defaults, how they are intended to be used, and a table containing all available settings. Additional configuration is done by populating component definition files; see the [Component Definition Files](https://github.com/NTIA/scos-sensor/wiki/Component-Definition-Files) page for more information.
 
 ## The Provided `env.template` File
@@ -49,6 +47,10 @@ The following is a table containing the full set of environment variables used b
 |`ADMIN_PASSWORD`
 |Password used to generate admin user
 | Yes
+
+|`API_SHM_SIZE`
+|Size to allocate shared memory (/dev/shm) in the API container for parallel processing of IQ data with Ray
+| Yes. The default of `16gb` may be too large for some sensors.
 
 |`AUTHENTICATION`
 |Authentication method used for SCOS Sensor. Supports `TOKEN` or `CERT`
@@ -149,6 +151,10 @@ The following is a table containing the full set of environment variables used b
 |`SIGAN_POWER_SWITCH`
 |Optional setting used to indicate the name of a https://github.com/NTIA/Preselector[WebRelay] that may be used to power cycle the signal analyzer if necessary. Note: specifics of power-cycling behavior are implemented within the signal analyzer plugins, or in actions.
 |
+
+|`SSD_DEVICE`
+|The device (e.g., /dev/sda/) which is mapped to /dev/nvme0n1 within the API container. This is currently only used to retrieve SSD SMART diagnostics (in SCOS Actions).
+|Yes
 
 |`SSL_CA_PATH`
 |Path to a CA certificate used to verify SCOS Sensor client certificate(s) when `AUTHENTICATION` is set to `CERT`
